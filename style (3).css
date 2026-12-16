@@ -1,0 +1,225 @@
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+#home {
+background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 100%);
+}
+
+#home .badge {
+font-size: 1rem;
+padding: 0.5rem 1.2rem;
+}
+
+#home h1 {
+color: #1a2a6c;
+}
+
+#home .btn-primary {
+background: #1a2a6c;
+border-color: #1a2a6c;
+transition: all 0.3s ease;
+}
+
+#home .btn-primary:hover {
+background: #0f1a45;
+border-color: #0f1a45;
+transform: translateY(-2px);
+box-shadow: 0 8px 20px rgba(26, 42, 108, 0.3);
+}
+
+#home .btn-outline-secondary:hover {
+transform: translateY(-2px);
+}
+
+#home img {
+transition: transform 0.4s ease;
+}
+
+#home img:hover {
+transform: scale(1.02);
+}
+
+
+#about .card {
+transition: all 0.3s ease;
+background: #ffffff;
+}
+
+#about .card:hover {
+transform: translateY(-5px);
+box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+#about .card i {
+transition: transform 0.3s ease;
+}
+
+#about .card:hover i {
+transform: scale(1.1);
+}
+
+
+.bg-light img {
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
+}
+
+.bg-light img:hover {
+transform: scale(1.05);
+box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+#pets .card {
+transition: all 0.3s ease;
+}
+
+#pets .card:hover {
+transform: translateY(-8px);
+box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12) !important;
+}
+
+#pets .card-img-top {
+height: 250px;
+object-fit: cover;
+transition: transform 0.4s ease;
+}
+
+#pets .card:hover .card-img-top {
+transform: scale(1.03);
+}
+
+#pets .badge {
+font-size: 0.75rem;
+padding: 0.4rem 0.8rem;
+}
+
+#pets .btn-outline-primary {
+border-width: 2px;
+transition: all 0.3s ease;
+}
+
+#pets .btn-outline-primary:hover {
+background: #1a2a6c;
+color: #fff;
+transform: translateY(-2px);
+box-shadow: 0 4px 12px rgba(26, 42, 108, 0.25);
+}
+
+
+#help {
+background: #f8f9fa;
+}
+
+#help .list-unstyled i {
+font-size: 1.2rem;
+}
+
+#help .card {
+background: #ffffff;
+}
+
+#help .form-control {
+border: 1px solid #ced4da;
+transition: all 0.3s ease;
+}
+
+#help .form-control:focus {
+border-color: #1a2a6c;
+box-shadow: 0 0 0 0.25rem rgba(26, 42, 108, 0.15);
+}
+
+#help .btn-success {
+background: #27ae60;
+border-color: #27ae60;
+transition: all 0.3s ease;
+}
+
+#help .btn-success:hover {
+background: #1e8449;
+border-color: #1e8449;
+transform: translateY(-2px);
+box-shadow: 0 8px 20px rgba(39, 174, 96, 0.3);
+}
+
+
+footer {
+background: #1a1a2e !important;
+border-top: 4px solid #f1c40f;
+}
+
+footer h5 {
+color: #f1c40f;
+letter-spacing: 0.5px;
+}
+
+footer .text-secondary-emphasis {
+color: #b0b0b0 !important;
+}
+
+footer .fa-vk:hover { color: #4c75a3; }
+footer .fa-telegram:hover { color: #0088cc; }
+footer .fa-instagram:hover { color: #e4405f; }
+footer .fa-youtube:hover { color: #ff0000; }
+
+footer .fab {
+transition: all 0.3s ease;
+}
+
+footer .fab:hover {
+transform: translateY(-3px) scale(1.1);
+}
+
+
+@media (max-width: 991.98px) {
+#home .display-4 {
+font-size: 2.8rem;
+}
+}
+
+@media (max-width: 767.98px) {
+#home {
+text-align: center;
+}
+
+#home .d-flex {
+justify-content: center;
+}
+
+#home .display-4 {
+font-size: 2.2rem;
+}
+
+#pets .card-img-top {
+height: 200px;
+}
+
+#help .row {
+flex-direction: column-reverse;
+}
+
+footer .row > div {
+text-align: center;
+}
+
+footer .d-flex {
+justify-content: center;
+}
+}
+
+@media (max-width: 575.98px) {
+#home .display-4 {
+font-size: 1.8rem;
+}
+
+#home .btn {
+font-size: 0.9rem;
+padding: 0.5rem 1.5rem;
+}
+
+#pets .card-img-top {
+height: 180px;
+}
+}
